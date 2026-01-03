@@ -10,6 +10,15 @@
 //
 // Use only what you learned! No loops yet, so you'll have to use recursion!
 
+fn factorial(num: usize) -> usize {
+    if num == 0{
+        return 1
+    }
+
+    num * factorial(num - 1)
+
+}
+
 #[cfg(test)]
 mod tests {
     use crate::factorial;
